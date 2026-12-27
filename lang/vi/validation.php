@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'accepted' => ':attribute phải được chấp nhận.',
+    'array' => ':attribute phải có dạng danh sách.',
+    'boolean' => ':attribute phải có giá trị đúng hoặc sai.',
+    'date' => ':attribute không phải ngày hợp lệ.',
+    'email' => ':attribute phải là địa chỉ email hợp lệ.',
+    'image' => ':attribute phải là tệp hình ảnh.',
+    'integer' => ':attribute phải là số nguyên.',
+    'max' => [
+        'array' => ':attribute không được có quá :max mục.',
+        'file' => ':attribute không được vượt quá :max KB.',
+        'numeric' => ':attribute không được lớn hơn :max.',
+        'string' => ':attribute không được dài quá :max ký tự.',
+    ],
+    'mimes' => ':attribute phải có định dạng: :values.',
+    'min' => [
+        'array' => ':attribute phải có ít nhất :min mục.',
+        'file' => ':attribute phải có dung lượng tối thiểu :min KB.',
+        'numeric' => ':attribute phải có giá trị tối thiểu :min.',
+        'string' => ':attribute phải có ít nhất :min ký tự.',
+    ],
+    'numeric' => ':attribute phải là số.',
+    'required' => 'Vui lòng nhập :attribute.',
+    'string' => ':attribute phải là chuỗi ký tự.',
+    'uploaded' => 'Không thể tải ảnh. Vui lòng kiểm tra định dạng và dung lượng (tối đa 5 MB).',
+    'url' => ':attribute phải là đường dẫn hợp lệ.',
+    'attributes' => [
+        'images' => 'hình ảnh',
+        'images.*' => 'ảnh được chọn',
+        'price' => 'giá thuê',
+        'area' => 'diện tích',
+        'name' => 'họ tên',
+        'email' => 'địa chỉ email',
+        'phone' => 'số điện thoại',
+        'house_id' => 'nhà trọ',
+        'room_id' => 'phòng trọ',
+        'status' => 'trạng thái',
+    ],
+];
