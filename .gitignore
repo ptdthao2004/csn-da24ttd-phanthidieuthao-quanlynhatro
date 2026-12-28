@@ -1,81 +1,83 @@
-*.log
-.DS_Store
+# Environment files
 .env
 .env.backup
 .env.production
-.phpactor.json
-.phpunit.result.cache
-/.codex
-/.cursor/
-/.idea
-/.nova
-/.phpunit.cache
-/.vscode
-/.zed
-/auth.json
-/node_modules
-/public/build
-/public/fonts-manifest.dev.json
-/public/hot
-/public/storage
-/storage/*.key
-/storage/pail
-/vendor
-_ide_helper.php
-Homestead.json
-Homestead.yaml
-Thumbs.db
-backup_admin_readonly_20261206_120935/
 
-# Local development and AI tool configuration
+# Laravel dependencies
+/scr/vendor/
+
+# Node.js dependencies
+/scr/node_modules/
+
+# Laravel generated files
+/scr/public/build/
+/scr/public/fonts-manifest.dev.json
+/scr/public/hot
+/scr/public/storage
+/scr/storage/*.key
+/scr/storage/pail
+
+# Laravel runtime files
+/scr/storage/framework/views/*
+/scr/storage/framework/cache/*
+/scr/storage/framework/sessions/*
+/scr/storage/logs/*
+
+# Local uploaded files
+/scr/storage/app/public/
+
+# Local databases
+/scr/database/*.sqlite
+
+# Logs and temporary files
+*.log
+*.bak
+*.bak_*
+*.save
+*.role-backup
+*.manager-backup
+*.breeze-backup
+*.sb-*
+
+# Local backups
+backup_admin_readonly_20261206_120935/
+/scr/public/storage.backup-before-link-20261204/
+
+# IDE and editor
+/.codex/
+/.cursor/
+/.idea/
+/.nova/
+/.phpunit.cache/
+/.vscode/
+/.zed/
+.phpactor.json
+_ide_helper.php
+
+# AI development tools
 .claude/
 .mcp.json
 AGENTS.md
 CLAUDE.md
+
+# Composer authentication
+/auth.json
+
+# Laravel local tooling
+/boost.json
 
 # Unnecessary generated files
 /1
 /array:3
 /Nhà trọ Sinh viên
 
-# Laravel runtime files
-/storage/framework/views/*
-/storage/framework/cache/*
-/storage/framework/sessions/*
-/storage/logs/*
-
-# Local SQLite database
-/database/*.sqlite
-
-# macOS
+# macOS and Windows
 .DS_Store
+Thumbs.db
 
-# Uploaded user images
+# PHPUnit
+.phpunit.result.cache
 
-
-# Backup and temporary source files
-*.bak
-*.save
-*.role-backup
-*.manager-backup
-*.breeze-backup
-*.sb-*
-/public/storage.backup-before-link-20261204/
-
-# Uploaded user images
-/storage/app/public/
-
-# Backup and temporary source files
-*.bak
-*.save
-*.role-backup
-*.manager-backup
-*.breeze-backup
-*.sb-*
-/public/storage.backup-before-link-20261204/
-
-# Dated backup files
-*.bak_*
-
-# Local development tooling
-/boost.json
+# Other local configuration
+Homestead.json
+Homestead.yaml

@@ -9,8 +9,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('contacts', function (Blueprint $table) {
-            $table->dropForeign(['room_id']);
-            $table->dropForeign(['student_id']);
+            $table->dropForeign('yeu_cau_lien_hes_phong_tro_id_foreign');
+            $table->dropForeign('yeu_cau_lien_hes_sinh_vien_id_foreign');
         });
 
         Schema::table('contacts', function (Blueprint $table) {
@@ -29,8 +29,8 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('contacts', function (Blueprint $table) {
-            $table->dropForeign(['room_id']);
-            $table->dropForeign(['student_id']);
+            $table->dropForeign('contacts_room_id_restrict_foreign');
+            $table->dropForeign('contacts_student_id_restrict_foreign');
         });
 
         Schema::table('contacts', function (Blueprint $table) {
