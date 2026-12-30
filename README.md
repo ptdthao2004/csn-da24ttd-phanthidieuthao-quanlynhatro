@@ -248,13 +248,6 @@ quan-ly-nha-tro/
 - **Sinh viên thực hiện:** Phan Thị Diệu Thảo.
 - **Lớp:** DA24TTD.
 - **Giảng viên hướng dẫn:** Nguyễn Hoàng Duy Thiện.
-- **Đơn vị:** Trường Kỹ thuật và Công nghệ – Trường Đại học Trà Vinh.
+- **Đơn vị:** Trường Kỹ thuật và Công nghệ –  Đại học Trà Vinh.
 - **Năm thực hiện:** 2026.
 
----
-
-**Lưu ý bảo mật:**
-
-- Tệp `.env` chứa thông tin cấu hình và thông tin kết nối cơ sở dữ liệu, không đưa tệp này lên GitHub.
-- Không đưa các thư mục `vendor` và `node_modules` lên repository vì có thể cài đặt lại thông qua Composer và npm.
-- Không công khai mật khẩu hoặc thông tin đăng nhập cá nhân trong README.
